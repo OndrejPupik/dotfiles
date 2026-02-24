@@ -1,0 +1,23 @@
+[font]
+size = 8.0
+
+[font.bold]
+family = "AcPlus IBM BIOS"
+style = "Bold"
+
+[font.bold_italic]
+family = "AcPlus IBM BIOS"
+style = "Bold Italic"
+
+[font.italic]
+family = "AcPlus IBM BIOS"
+style = "Bold Italic"
+
+[font.normal]
+#family = "CaskaydiaMonoNerdFont"
+family = "AcPlus IBM BIOS"
+style = "Bold"
+
+[colors.primary]
+background = "0x000000"  # black background
+foreground = "0xFFFFFF"  
